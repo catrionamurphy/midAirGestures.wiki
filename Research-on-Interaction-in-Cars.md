@@ -22,3 +22,9 @@
 * Auditory feedback can be disruptive during conversations between passengers
 * Thermal feedback has not yet been investigated – heated seating and wheels are available though
 * Studies showed that the direction of temperature change from warm to cold can be correctly recognized with 94% accuracy
+
+
+# ACM Digital Library
+## Bimodal Feedback for In-Car Mid-Air Gesture Interaction
+### Gozel Shakeri, John H. Williamson, Stephen A. Brewster
+* 
