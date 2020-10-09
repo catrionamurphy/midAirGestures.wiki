@@ -28,3 +28,38 @@
 ## Bimodal Feedback for In-Car Mid-Air Gesture Interaction
 ### Gozel Shakeri, John H. Williamson, Stephen A. Brewster
 * 
+
+
+
+## Thermal In-Car Interaction for Navigation (same as above, formal paper)
+### Patrizia Di Campli San Vito, Stephen A. Brewster, Frank Pollick, Stuart White
+*
+
+
+## Novel Multimodal Feedback Techniques for In-Car Mid-Air Gesture Interaction
+### Gozel Shakeri, John H. Williamson, Stephen Brewster
+*
+
+
+## How Do Novice Older Users Evaluate and Perform Mid-Air Gesture Interaction for the First Time?
+### Arthur Theil Cabreira, Faustina Hwang
+*
+
+
+## Does Haptic Feedback Change the Way we View Touchscreens in Cars?
+### Matthew J. Pitts, Gary E. Burnett, Mark A. Williams, Tom Wellings
+*
+
+
+## User Experience and Expectations of Haptic Feedback in In-Car Interaction
+### Kaisa Väänänen-Vainio-Mattila, Jani Heikkinen, Ahmed Farooq, Grigori Evreinov, Erno Mäkinen, Roope Raisamo
+*
+
+## Evaluating Haptic Feedback on a Steering Wheel in a Simulated Driving Scenario
+### Gozel Shakeri, Stephen A. Brewster, John Williamson, Alexander Ng
+*
+
+
+## May the Force Be with You: Ultrasound Haptic Feedback for Mid-Air Gesture Interaction in Cars
+### Gozel Shakeri, John H. Williamson, Stephen Brewster
+*
