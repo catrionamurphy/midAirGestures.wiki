@@ -43,8 +43,18 @@
 
 ## How Do Novice Older Users Evaluate and Perform Mid-Air Gesture Interaction for the First Time?
 ### Arthur Theil Cabreira, Faustina Hwang
-*
+* Mid-air gestures are often seen as "natural and intuitive"
+* Very little research into how older adults perceive and interact with such interfaces
+* This is a study of 20 older adults and 20 you adults performing 15 common gestures & complete 5 computer tasks while using mid-air gestures.
+* They have no previous experience with mid-air gestures
+* Aim is to learn how each age group interacts with mid-air gestures 
+* Based on perceived easiness, confidence, intention of use, and physical effort
+* HCI researchers look to find effective ways to make interacting with computers easy, efficient and enjoyable for older adults as they may have age-related issues that would make this harder for them - including cognitive, sensory & motor decline
+* Specific guidelines need to be made with the older population taken into consideration with regards to designing and developing mid-air gesture-based interfaces
 
+***
+Previous Work
+*
 
 ## Does Haptic Feedback Change the Way we View Touchscreens in Cars?
 ### Matthew J. Pitts, Gary E. Burnett, Mark A. Williams, Tom Wellings
