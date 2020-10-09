@@ -1,1 +1,1 @@
-![Original Mind Map](C:\Users\murph\Documents\Uni\Year 4\Mid Air Gestures Research)
+![Original Mind Map](C:\Users\murph\Documents\Uni\Year 4\Mid Air Gestures Research\mindmap.png)
