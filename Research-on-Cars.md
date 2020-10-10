@@ -36,4 +36,13 @@ _Black Badge_
 * Central Display 12.3" Touchscreen with a split-screen view i.e. you can change music without losing sight of navigation
 * Touch Screen Remote in the rear console so passengers can access the Central Display - control infotainments functions, adjust ventilation, open/close sunroom, configurations for mood lighting
 * Apple CarPlay
-* My Bentley App - private eCall, lock my car, 
+* My Bentley App - private eCall, lock my car
+
+## Range Rover
+* Configurable Ambient Lighting - 10 colours
+* Infotainment - rear seat 10" HD seat-mounted touchscreens fitted with wireless headphones, remote, USB and HDMI ports
+* Smartphone pack - connect to a smartphone. Applications include Android Auto and Apple CarPlay
+* Meridian Sound System
+* Four Zone Climate Control -  allows you to select individual temperature settings for every seat in your cabin.
+* Hot Stone Massage Seats
+* Cabin Air Ionisation
