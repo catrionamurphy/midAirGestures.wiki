@@ -32,3 +32,8 @@ _Black Badge_
 * Acoustic Glazing and Soundproofing
 * Naim Audio - 20, custom made speakers, 20 channels, 2200 watt amplifier
 * Bottle Coolers
+### Flying Spur
+* Central Display 12.3" Touchscreen with a split-screen view i.e. you can change music without losing sight of navigation
+* Touch Screen Remote in the rear console so passengers can access the Central Display - control infotainments functions, adjust ventilation, open/close sunroom, configurations for mood lighting
+* Apple CarPlay
+* My Bentley App - private eCall, lock my car, 
