@@ -27,7 +27,15 @@
 # ACM Digital Library
 ## Bimodal Feedback for In-Car Mid-Air Gesture Interaction
 ### Gozel Shakeri, John H. Williamson, Stephen A. Brewster
-* 
+* BMW 5 & 7 series currently already use in-air gestures but the feedback is mainly visual. 
+* a drivers focus should not be on a screen, but on the road so this sort of feedback is inappropriate.
+* visual distraction contriutes to 60% of crashes and near crash incidents.
+* could use auditory, tactile, peripheral vision (ambient)
+* vibrations on the steering wheel are easily implemented but can be confused with the natural vibrations of a car and auditory feedback can be disruptive during conversations
+* looking into peripheral lights & cutaneous push (Pins pushing out of the steering wheel against your hand)
+* peripheral feedback can be perceived while looking ahead and has been shown to decrease eyes-off-the-road time
+* cutaneous push has a recognition accuracy of 88.7%
+* these techniques reduce eyes-off-the-road time but no not increase mental demand.
 
 
 
@@ -48,13 +56,17 @@
 * This is a study of 20 older adults and 20 you adults performing 15 common gestures & complete 5 computer tasks while using mid-air gestures.
 * They have no previous experience with mid-air gestures
 * Aim is to learn how each age group interacts with mid-air gestures 
-* Based on perceived easiness, confidence, intention of use, and physical effort
+* Based on perceived easiness, confidence, the intention of use, and physical effort
 * HCI researchers look to find effective ways to make interacting with computers easy, efficient and enjoyable for older adults as they may have age-related issues that would make this harder for them - including cognitive, sensory & motor decline
 * Specific guidelines need to be made with the older population taken into consideration with regards to designing and developing mid-air gesture-based interfaces
 
 ***
-Previous Work
-*
+Related Work
+* Older people are typically slower at performing touchscreen gestures on mobile phones but they are not necessarily less accurate
+* familiarity and intuitiveness can influence gesture performance
+* A similar study for mid-air gestures needs to be done as it lacks haptic feedback and is heavily reliant on visual feedback which could impact people's performance
+* study on older users performing mid-air gestures to control a tv used a multitude of techniques and it was reported that the older adults had a positive attitude towards this. However, they were allowed frequent breaks to allow their arms to rest so there is still a gap in research on how arm fatigue could affect gesturing.
+* 
 
 ## Does Haptic Feedback Change the Way we View Touchscreens in Cars?
 ### Matthew J. Pitts, Gary E. Burnett, Mark A. Williams, Tom Wellings
