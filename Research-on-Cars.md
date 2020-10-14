@@ -46,3 +46,26 @@ _Black Badge_
 * Four Zone Climate Control -  allows you to select individual temperature settings for every seat in your cabin.
 * Hot Stone Massage Seats
 * Cabin Air Ionisation
+
+## Mercedes
+### S-Class
+* Smartphone integration with Android Auto and Apple CarPlay™
+* Ambient lighting – choice of 64 colour settings
+Rear Seat Comfort Package
+* 14 air chambers enable ENERGIZING massage function featuring 6 different programmes with a relaxing, stimulating or mobilising effect, "firm" and "gentle" settings, duration between 12 and 15 minutes
+
+Active Multicontour Seat Package
+* Massage chair as above
+* Two of the massage programmes have an additional warming effect modelled on the hot-stone massage principle
+* Seat heating Plus for driver and front passenger (902)
+* Electrically adjustable 4-way lumbar support
+
+Rear Luxury Lounge equipment line
+* 2 × wireless headsets
+* Chauffeur position for the front passenger seat, providing more rear legroom on the passenger side
+* Executive rear seat on the front passenger side with electrically-extending leg rest
+* Front passenger seat with extended adjustment
+* Multi-contour rear seats with ENERGIZING massage function including six programmes and two intensities designed to relax, stimulate or energise
+* Rear Seat Entertainment System
+* Rear wireless charging
+* TV tuner
