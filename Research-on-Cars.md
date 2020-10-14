@@ -38,7 +38,8 @@ _Black Badge_
 * Apple CarPlay
 * My Bentley App - private eCall, lock my car
 
-## Range Rover
+## Land Rover
+### Range Rover
 * Configurable Ambient Lighting - 10 colours
 * Infotainment - rear seat 10" HD seat-mounted touchscreens fitted with wireless headphones, remote, USB and HDMI ports
 * Smartphone pack - connect to a smartphone. Applications include Android Auto and Apple CarPlay
