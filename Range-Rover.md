@@ -1,5 +1,6 @@
 # Features
-* Configurable Ambient Interior Lighting with a choice of 10 colors adds greatly to the overall sense of calm: https://www.youtube.com/watch?v=cq1VtIw3j58&ab_channel=MarkForrest
+* Configurable Ambient Interior Lighting with a choice of 10 colors adds greatly to the overall sense of calm
+* Example: https://www.youtube.com/watch?v=cq1VtIw3j58&ab_channel=MarkForrest
 * back seats - extended recline and integrated side cushions mean the passenger can adjust their seat into their optimum position
 * Optional Executive Class Comfort features, including adjustable bolsters, upper seat shoulder support, headrest pillows and ‘hot stone’ massage, further enhance the rear passenger’s journey. Whilst additional Executive Class Comfort Plus features – such as heated armrests, heated calf rest and a footrest with a dedicated area to warm your feet 
 * power deployable centre console to reveal a centre seat for a third occupant. Or, fold your rear Executive Class seats forward. You can do so even when you’re not in the vehicle using the Remote Intelligent Seat Fold application.
