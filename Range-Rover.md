@@ -12,5 +12,7 @@
 ## Ambient Lighting
 * https://www.youtube.com/watch?
 
-* From the video it is obvious that the lights are visible all around the bottom of the car on the inside. There are lights in the side pockets, door handles and behind the centre console
-* There are 10 different colours
+* From the video it is obvious that the lights are visible all around the bottom of the car on the inside.
+* door, inside handle, footwell, center compartment (fireplace), pedals, door bins in back & front 
+* There are 10 different colours - ultraviolet, spark blue, moonlight, racing red, electric blue, limelight, amber glow, sunset, ice white, day light
+* 4 different brightness settings
