@@ -13,4 +13,4 @@
 * https://www.youtube.com/watch?
 
 * From the video it is obvious that the lights are visible all around the bottom of the car on the inside. There are lights in the side pockets, door handles and behind the centre console
-
+* There are 10 different colours
