@@ -1,5 +1,5 @@
 **Home**
-* [Home](/)
+* [Home](https://github.com/catrionamurphy/midAirGestures/wiki)
 * [Project Proposal](https://github.com/catrionamurphy/midAirGestures/wiki/Mid-Air-Gesture-Interaction-in-Cars)
 
 
