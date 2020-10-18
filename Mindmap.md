@@ -1,0 +1,1 @@
+![Original Mind Map](https://github.com/catrionamurphy/midAirGestures/blob/master/images/mindmap.png)
