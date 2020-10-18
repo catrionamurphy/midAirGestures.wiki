@@ -29,4 +29,4 @@
 ## For Future
 * Meetings every Tuesday 10am
 
-06/10/2020
+*06/10/2020*
