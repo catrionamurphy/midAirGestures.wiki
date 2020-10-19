@@ -36,3 +36,28 @@ Findings suggest feedback design supports users effectively and participants, in
 Light feedback was effective solo but paired with audio and tactile, was most useful.
 
 Non-visual cues made visual changes more noticeable
+
+
+***
+
+# Google Announces New Nest Thermostat that Uses Radar to Detect When You’re Nearby
+**Authors:**
+Todd Haselton
+
+**Source:** CNBC
+
+**Year:** 2020
+
+This article talks about how Google released a new Nest Thermostat with completely new design – rather than rotate face, touch and swipe down the side
+
+Other similar products include Ecobee and Honeywell
+
+Earlier versions learned users trends to adjust their temperature to help save on costs
+
+This Nest allows people to control temperature of home from their phone but doesn’t learn trends but recommends money saving schedules – save 10-12% on heating and 15% on cooling
+
+New design is more sleek
+
+Google’s Soli Radar, used in pixel 4, which detects movement and automatically lights up screen but isn’t used to detect any gestures
+
+Setup through google home app
