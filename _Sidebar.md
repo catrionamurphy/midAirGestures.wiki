@@ -18,3 +18,4 @@
 **Design**
 * [User Personas, Stories & Scenarios](https://github.com/catrionamurphy/midAirGestures/wiki/User-Personas,-Stories-&-Scenarios)
 * [Mindmap](https://github.com/catrionamurphy/midAirGestures/wiki/Mindmap)
+* [Gesture Elicitation](https://github.com/catrionamurphy/midAirGestures/wiki/Gesture-Elicitation)
