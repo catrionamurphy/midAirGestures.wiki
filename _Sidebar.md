@@ -6,12 +6,14 @@
 **Minutes**
 * [Meeting 1](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-1-Minutes)
 * [Meeting 2](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-2-Minutes)
+* [Meeting 3](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-3-Minutes)
 
 **Research**
 * [Cars](https://github.com/catrionamurphy/midAirGestures/wiki/Research-on-Cars)
 * [Mid-Air Gesturing & Feedback](https://github.com/catrionamurphy/midAirGestures/wiki/Research-on-Interaction-in-Cars)
 * [Summaries](https://github.com/catrionamurphy/midAirGestures/wiki/Summaries)
 * [Range Rover](https://github.com/catrionamurphy/midAirGestures/wiki/Range-Rover)
+* [Leap Motion](https://github.com/catrionamurphy/midAirGestures/wiki/Leap-Motion)
 
 **Design**
 * [User Personas, Stories & Scenarios](https://github.com/catrionamurphy/midAirGestures/wiki/User-Personas,-Stories-&-Scenarios)
