@@ -16,7 +16,7 @@ Questions:
 4. How would u roll the windows up? 
 5. And down?
 6. How would you turn the massage chairs on?
-7. How would you change a song
-8.
-9.
-10.
+7. How would you skip a song?
+8. Or previous song?
+9. 
+10. 
