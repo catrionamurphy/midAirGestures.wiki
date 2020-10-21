@@ -5,7 +5,7 @@ Users will be given multiple different scenarios about interactions they could d
 
 There will be roughly 10 questions and a minimum of 20 users participating
 
-First, I will introduce the participant, giving them the basic background of my project. I will then ask them to set up their phone so that I can see them sitting and hold their hand above the center console. They should be sitting in the back seat. 
+First, I will introduce the participant, giving them the basic background of my project. I will then ask them to set up their phone so that I can see them sitting and holding their hand above the center console. If this is not possible, then their hand over the console will be enough or they could get a family member to video them. They should be sitting in the back seat. The participants will be encouraged to be as creative as possible with their gestures. 
 
 This will need to be done over Zoom and be recorded. I will make sure all participants are aware of this before the Zoom meeting starts.
 
@@ -18,5 +18,4 @@ Questions:
 6. How would you turn the massage chairs on?
 7. How would you skip a song?
 8. Or previous song?
-9. 
-10. 
+9. How would you change the colour of the ambient lighting in the car?
