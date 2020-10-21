@@ -16,3 +16,28 @@
 * door, inside handle, footwell, center compartment (fireplace), pedals, door bins in back & front 
 * There are 10 different colours - ultraviolet, spark blue, moonlight, racing red, electric blue, limelight, amber glow, sunset, ice white, day light
 * 4 different brightness settings
+
+## Heated and Massage Chairs
+* https://www.landrover.co.uk/ownership/guides-and-manuals/range-rover/comfort-and-convenience.html
+
+**For front seats**
+* 5 different massage formats: wave, pulse, pulse duo, combination and hot stone(warms up and down the spine)
+* intensity level: 1 to 5
+* 20 minute cycle
+* can be set to automatically set when first in car or on a timer
+
+**For rear seats**
+* comfort controller - mobile phone app to control the massage chairs in the rear.
+* app connects to the vehicle through wifi
+* phone needs to be registered to vehicle
+* wifi hotspot in car
+* app works the same way as control panel for front seats
+
+## Four Zone Climate Control
+* https://www.youtube.com/results?search_query=range+rover+climate+control+system
+
+* front cabin - manually rotary controls
+* fan speed
+* can sync front two to drivers settings
+
+* 
