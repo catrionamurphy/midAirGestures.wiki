@@ -1,5 +1,8 @@
-# System Architecture
-### Native Application Interface
-* provided through the dynamically loaded library
-* connects to leap motion service & provides tracking data to your application
-* can link into the library through the language bindings provided for python
+## Euan Freeman - Gesture Recognition Guide
+A leap motion is a sensor-based system which means there is a stream of continuous data. 
+### Finite State Machines
+* describes a system in terms of its States & the Transitions between states
+* Different States of Leap motion
+1. NoHands: no hands are detected by leap motion
+2. Hand: one or more hands detected
+3. FingersOpen: five fingers are extended
