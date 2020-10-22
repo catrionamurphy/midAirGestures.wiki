@@ -20,3 +20,4 @@
 * [Mindmap](https://github.com/catrionamurphy/midAirGestures/wiki/Mindmap)
 * [Gesture Elicitation](https://github.com/catrionamurphy/midAirGestures/wiki/Gesture-Elicitation)
 * [Introduction Script](https://github.com/catrionamurphy/midAirGestures/wiki/Introduction-Script)
+* [Debriefing Scripts](https://github.com/catrionamurphy/midAirGestures/wiki/Debrief-Script)
