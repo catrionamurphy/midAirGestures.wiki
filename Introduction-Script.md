@@ -1,4 +1,10 @@
 # Introduction Script
+## Gesture Elicitation Survey
+### Level 4 Honours Project 
+### Catriona Murphy
+
+***
+
 The general aim of this experiment is to learn about what gestures people will associate with different actions in a car if there was a sensor in the centre console of the back seat. We require your participation so that we can see what gestures passengers would use in different scenarios while being driven about.
 
 The experiment will require each you to sit in the back seat of your car, if you have one, or a chair in your house. For a more realistic participation, we ask that, if you do have access to a car, that you use this.
