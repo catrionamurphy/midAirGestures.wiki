@@ -11,7 +11,7 @@ You will be asked 10 questions. These questions will ask you how you would do so
 
 It doesn’t matter what gestures you use as the aim of the survey is to gather as many different gestures as possible from participants.
  
-This survey will be done over Zoom and it will be recorded. If, at any time, you wish to withdraw from the experiment, just let me know.
+This survey will be done over Zoom and it will be recorded. If, at any time, you wish to withdraw from the experiment, just let me know. Please set up your phone so that your hand is visible to the camera.
  
 Do you agree to take part in this survey?
 
