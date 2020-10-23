@@ -22,3 +22,4 @@
 * [Introduction Script](https://github.com/catrionamurphy/midAirGestures/wiki/Introduction-Script)
 * [Debriefing Scripts](https://github.com/catrionamurphy/midAirGestures/wiki/Debrief-Script)
 * [Consent Forms](https://github.com/catrionamurphy/midAirGestures/wiki/Consent-Form)
+* [Information Sheet](https://github.com/catrionamurphy/midAirGestures/wiki/Information-Sheet)
