@@ -45,6 +45,10 @@
 * fan speed
 * can sync front two to drivers settings
 
+* https://www.youtube.com/watch?v=rHi35aVlaNs&ab_channel=BenHardy
+* can adjust on either side
+* from centre console
+
 ## Adjust Rear Seats
 * https://youtu.be/cYO-D0kjuPM
 * door panel at handle
@@ -74,4 +78,12 @@
 * Fold button retracts centre console
 * buttons on side of centre headrest to move it up and down
 
+## Infotainment System
+* can control radio 
+* control navigation
+* control seats
 * 
+
+## Land Rover Autobiography
+* Champagne cooler
+* Door slides up and down - two switches to open and close
