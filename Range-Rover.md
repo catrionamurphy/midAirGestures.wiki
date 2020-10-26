@@ -67,7 +67,7 @@
 * if seat is reclined and back door is opened, it will automatically sit back up
 * When rear seats are unoccupied, they will always return to original position
 
-## Deploy Rear Seat Centre Console
+## Deploy Rear Seat Centre Console - Executive Class
 * https://www.landrover.co.uk/ownership/guides-and-manuals/range-rover/gallery/comfort-convenience.html/295-718428
 * allows access to cup holders, connectivity sockets and storage compartments 
 * button press and it falls forward slowly
