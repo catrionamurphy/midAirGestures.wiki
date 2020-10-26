@@ -21,17 +21,22 @@
 * https://www.landrover.co.uk/ownership/guides-and-manuals/range-rover/comfort-and-convenience.html
 
 **For front seats**
-* 5 different massage formats: wave, pulse, pulse duo, combination and hot stone(warms up and down the spine)
+* 5 different massage formats: wave, pulse, pulse duo, combination and hot stone(central heat warms up and down the spine)
 * intensity level: 1 to 5
 * 20 minute cycle
 * can be set to automatically set when first in car or on a timer
+* needs to be turned on
 
 **For rear seats**
-* comfort controller - mobile phone app to control the massage chairs in the rear.
+* comfort controller - mobile phone app to control the massage chairs in the rear or rear touchscreens or remote
+* for the temperature of the seats + and - for the temperature of the seats
+* Massage works the same
+* Massage program can also be turned on using the controls situated by the door handle - last used program only
 * app connects to the vehicle through wifi
-* phone needs to be registered to vehicle
-* wifi hotspot in car
-* app works the same way as control panel for front seats
+* phone needs to be registered to the vehicle
+* wifi hotspot in the car
+* app works the same way as the control panel for front seats
+* can adjust the heat of the seats - upper, lower, leg rest, armrest, or center zone. adjusted using a temperature dial
 
 ## Four Zone Climate Control
 * https://www.youtube.com/results?search_query=range+rover+climate+control+system
@@ -40,4 +45,20 @@
 * fan speed
 * can sync front two to drivers settings
 
-* 
+## Adjust Rear Seats
+* https://youtu.be/cYO-D0kjuPM
+* door panel at handle
+* variety of switches to adjust 
+* leg rest - out, forward, up and back in
+* main chair - recline forwards and backward
+* headrest - forwards, backward, up and down
+* have to manually adjust the sides and the angle of the headrest
+* side bolsters - rotary control - clockwise to inflate, anti-clockwise to deflate
+* lumbar support - pull rotary forward and push back in
+* area up and down, move rotary up and down
+*  can also adjust front 
+* When reclining back seat, the front seat automatically adjusts and the screen also adjusts to be at correct angle and a foot rest is deployed from front seat
+* Can save 2 favourite setting to memory. 
+* to return to original setting press correct button
+* if seat is reclined and back door is opened, it will automatically sit back up
+* When rear seats are unoccupied, they will always return to original position
