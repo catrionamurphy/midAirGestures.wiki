@@ -62,3 +62,16 @@
 * to return to original setting press correct button
 * if seat is reclined and back door is opened, it will automatically sit back up
 * When rear seats are unoccupied, they will always return to original position
+
+## Deploy Rear Seat Centre Console
+* https://www.landrover.co.uk/ownership/guides-and-manuals/range-rover/gallery/comfort-convenience.html/295-718428
+* allows access to cup holders, connectivity sockets and storage compartments 
+* button press and it falls forward slowly
+* forward arrow button pushes forward the console revealing 2 cup holder
+* back arrow button will pull it back
+* Latch on underside of lid for storage and connectivity sockets HDMI&USB
+* Storage tray - second latch
+* Fold button retracts centre console
+* buttons on side of centre headrest to move it up and down
+
+* 
