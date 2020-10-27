@@ -17,6 +17,7 @@ Questions:
 * Lumbar support - move to the top or bottom of the chair
 * Need to pull it out and push back in?
 * The headrest can be moved forwards, backward, up, and down. How would you indicate this?
+* How would you inflate the side bolsters? And deflate?
 3. How would you turn the volume up for the music?
 4. How would u open the windows?
 * And close?
