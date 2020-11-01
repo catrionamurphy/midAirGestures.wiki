@@ -14,7 +14,7 @@ The plan was to try them out randomly with the first few participants and if the
 
 It was obvious when getting started that the sensor being on the side door was awkward and uncomfortable for the participant to gesture towards. The two participants that used this position ended up using their hand that was furthest away from the door and this resulted in them slightly twisting their body. I quickly discarded this area for the sensor and continued with the other two positions.
 
-The best position was clearly the front seat as people who had this area looked most comfortable and had a wider range of motion.
+The best position was clearly the front seat as people who had this area looked most comfortable and had a wider range of motion. I ended up doing more surveys in this position than any other as people looked more comfortable doing it in this position.
 
 
 ### Gestures
