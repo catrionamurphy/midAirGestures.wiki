@@ -27,4 +27,4 @@
 
 **Issues**
 * [Leap Motion Set Up](https://github.com/catrionamurphy/midAirGestures/wiki/Leap-Motion-Issues)
-* [Survey] (https://github.com/catrionamurphy/midAirGestures/wiki/Survey-Issues)
+* [Survey](https://github.com/catrionamurphy/midAirGestures/wiki/Survey-Issues)
