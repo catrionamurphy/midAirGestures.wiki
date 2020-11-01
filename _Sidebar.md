@@ -26,3 +26,4 @@
 * [Information Sheet](https://github.com/catrionamurphy/midAirGestures/wiki/Information-Sheet)
 
 **Issues**
+* [Leap Motion Set Up](https://github.com/catrionamurphy/midAirGestures/wiki/Leap-Motion-Issues)
