@@ -14,3 +14,5 @@
 * Visualise Gesture Data
 * For each task - how often was each gesture done
 * Bar charts?
+
+_10/11/2020_
