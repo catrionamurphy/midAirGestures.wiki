@@ -14,3 +14,5 @@
 * Try finish all the surveys
 * Get started working on recognising gestures in leap motion
 * Continue reading papers when I can - there is plenty on mid-air gesturing in cars but not for backseat passengers (this is our niche)
+
+_27/10/2020_
