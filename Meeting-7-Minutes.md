@@ -22,3 +22,5 @@
 * However, maybe doing 22 different actions is excessive
 * Pick a few that we want to implement will probably be best
 * Especially as some gestures are reused by participants which would get confusing
+
+_17/11/2020_
