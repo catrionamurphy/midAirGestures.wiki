@@ -192,49 +192,70 @@ I learnt that not all gestures are appropriate to be done while driving and that
 What would I have done differently?
 I would maybe have described the previous paper in more detail or not referenced it as much as it takes away from a lot of what is being done in this study.
 
-# Paper 4
-Reference
+# Novel Multimodal Feedback Techniques for In-Car Mid-Air Gesture Interaction
+### Reference
 Gözel Shakeri, John H. Williamson, and Stephen Brewster. 2017. Novel Multimodal Feedback Techniques for In-Car Mid-Air Gesture Interaction. In Proceedings of the 9th International Conference on Automotive User Interfaces and Interactive Vehicular Applications, ACM, Oldenburg Germany, 84–93. DOI:https://doi.org/10.1145/3122986.3123011
-Short summary
+**Short summary**
 This paper investigates how the use of non-visual feedback whilst performing mid-air gestures affects a driver’s performance. This is due to the fact mid-air gestures are already available in cars even though there is not a lot of research into the negative effects it might cause to a person driving. For example, a driver could end up looking away from the road for longer than if they were using a normal interface as mid-air gesture interaction is a new technology. This paper discusses 4 different types of in-car feedback including visual, auditory, peripheral vision and haptics in the form of cutaneous push. There is little research done on this before. An experimental test was done to see if the four feedback types were effective in the form of a driving simulation which monitored their driving. The users also filled out two questionnaires to describe the workload and their preferences and thoughts on the experiment. The experiment also included the users performing a series of gestures which were recorded. Overall, the core contribution of this paper is the new feedback techniques it provides for mid-air gesture interaction in cars.
-Why did I read this paper?
+
+**Why did I read this paper?**
 This paper was cited by a previous paper I had read on Ultrasound Haptic Feedback (paper 1) as a paper that had investigated unimodal feedback types. The paper presents two novel ways of providing feedback in cars when drivers perform mid-air gestures so I thought it would be very important and relevant to the research topic. Due to it being a relatively new area of research, the paper has only been cited 22 times but considering it was only written 3 years ago, it shows a lot of promise for the content.
-Personal View of the Paper
+
+**Personal View of the Paper**
 This paper makes a significant contribution regarding mid-air gesture interaction in cars. It shows new ways to provide feedback to users that is not limited to being only visual. This paper investigates how drivers, in a simulated driving scenario, react when presented with these types of feedback and if it reduces their time looking away from the road while gesturing and receiving feedback. Furthermore, the experiment that is done to show how they researched this topic is very appropriate and not too complicated for drivers to do. They then proceed to explain their results and how they analysed them whilst visualising the most important results in bar graphs so that readers can better understand the data
-What problems does this paper address?
+
+**What problems does this paper address?**
 This paper addresses the problem of visual feedback being the main type of feedback that is used in cars by looking into other feedback modalities that can be used.
-Is it an important problem?
+
+**Is it an important problem?**
 This is an important problem because, if the driver is not distracted by visual feedback and can instead receive feedback some other way, then it could reduce eyes-off-the-road time which therefore makes the driver a significantly safer driver.
-What is the significance of the result and its solution?
+
+**What is the significance of the result and its solution?**
 The ideas in this paper are highly significant as they address a problem with mid-air gesturing in cars that hadn’t yet been looked into.
-What are the claimed novel contributions of the paper?
+
+**What are the claimed novel contributions of the paper?**
 This paper presents a study on different feedback modalities for mid-air gesture interaction in cars to compare their effectiveness. In particular, it presents two new feedback types for in-car mid-air gesture interaction – peripheral vision and cutaneous push.
-What previous work is the basis for this research?
+
+**What previous work is the basis for this research?**
 There isn’t a lot of work that has been done on non-visual feedback for mid-air gesturing in cars. However, there has been research on them individually. Auditory feedback research has given contradicting evidence as to whether it leads to a reduced eyes-off-the-road time or not. Peripheral visual feedback is very effective for conveying information and it does not interfere with the performance of a primary task.  It demands significantly less visual attention than centre console infotainment systems. However, there has been no work done on whether it is an appropriate feedback method for mid-air gesture interaction. Haptic feedback has been looked into in cars, but it has not really been used alongside mid-air gesture. When tactile vibration has been used to provide feedback on a steering wheel, participants would struggle to correctly identify where the vibrations whereas it would get confused with the car’s natural vibrations. When tactile cutaneous push has been presented users were very accurate at recognising it.
-What methodology has been used?
+
+**What methodology has been used?**
 An experiment was set up to test four different types of feedback for four different types of mid-air gestures to find out which feedback type distracts the driver the least and is the most effective. The four different types of feedback were Swipe, Victory, Clockwise Circle and Anti-Clockwise Circle. Swipe was done left and right. These interactions had three parts to them – the gesture, duration of gesture and feedback time. To reduce the chance of unwanted feedback, the system was made so that the only feedback that was given was when the correct gesture was done. The four different types of feedback were visual, auditory, tactile, and peripheral lighting. Visual feedback was shown on the centre console to the right of the driver. The audio was presented after a gesture was recognised through earphones. Each gesture had a distinct audio associated to it. Tactile feedback involved three pins that protruded from the wheel at the drivers left palm. This type of tactile feedback was called cutaneous push. The peripheral light feedback was displayed on a LED strip behind the steering wheel.
+
 The equipment that was used was a computer, a screen displaying the driving simulation, a small screen which acted as the centre console, a Leap Motion, a web camera, solenoid powered pins on the steering wheel, a capacitive sensor attached to the steering wheel and a LED strip. The leap motion was placed where the gear stick would usually be so that it would be close to the steering wheel. The webcam recorded the participants eye gaze while they were performing the tasks. This helps with calculating eyes-off-the-road time. OpenDS was used for a lane-keeping driving simulation where the driver had to stay in the middle lane.
+
 The independent variable was the gesture type and the dependent variables were lane deviation, visual attention to primary task, number of correct gestures, task duration, perceived workload and a questionnaire.
+
 The experiment started after roughly 20s of the participant driving in the middle lane. For each type of feedback, each participant performed 30 gestures and this would last around 10 minutes. The gestures that were to be done were presented on the larger screen as a pop-up message as well as through speech through the earphones. The message was displayed for 3 seconds and the audio lasted around 2 seconds. The gestures were performed with the users right hand and were to be executed as quickly and as accurately as possible before returning their hand to the steering wheel. 5-10 seconds will pass before they are asked to perform another gesture to give participants a chance to return to the middle lane if they need to. After each feedback type is completed, the participants were asked to fill in a workload questionnaire.
-Does the methodology seem appropriate for this problem?
+
+**Does the methodology seem appropriate for this problem?**
 Yes, the methodology does seem appropriate for this problem as it explores different mid-air gestures for different feedback types. 
-What conclusions are drawn from the results?
+
+**What conclusions are drawn from the results?**
 Auditory and tactile feedback resulted in the least time looking away from the road which shows promise for providing non-visual feedback for mid-air gesture interaction. Feedback type had no significant effect on participants deviating from the middle lane. This was thought to be because the secondary task was too short, or the primary task was not challenging enough, and participants adapted to find the best position to hold the steering wheel. 
+
 If a gesture type took more time to be executed, then it would influence eyes-off-the-road time as it would increase the number of glances away from the road and increase the glance duration. Also, these gestures would be less successfully executed. This could be caused by sore arms from holding them up for too long.
+
 There were significant differences between secondary task performance depending on which feedback type was shown. Visual feedback received the best performed gestures and this was assumed to be because people are already familiar with visual feedback with auditory feedback being the second highest.
 Feedback type also influenced whether or not a participant would correct themselves if they performed a gesture wrong, especially with tactile feedback and ambient feedback causing higher rates.
+
 The best performed gesture was the V gesture. This was assumed to be because it is a single static motion. Swipe performed the worst, especially swiping right where users were swiping away from themselves. This was assumed to be because it might’ve caused more arm and shoulder fatigue.
 There was a large difference in perceived mental demand across the different feedback types, with tactile feedback causing the highest and auditory causing the least. Tactile feedback probably caused the highest mental demand due to it competing with the participant actually driving. It could also be because the participant was confused as tactile feedback on steering wheels is not common. 
+
 Visual feedback was the least preferred type of feedback and audio was the favourite followed by peripheral lights.
+
 Overall, the results show that the feedback types lead to less eyes-off-the-road time than visual feedback so they make driving safer while using mid-air gestures.
-Are they valid?
-Yes, these conclusions are valid because they are backed up by figures and calculations and there is also reasoning as to why these results occurred.  
-What did I learn?
+
+**Are they valid?**
+Yes, these conclusions are valid because they are backed up by figures and calculations and there is also reasoning as to why these results occurred.
+  
+**What did I learn?**
 I learnt that, by providing alternative feedback methods to visual, eyes-off-the-road time can be reduced when drivers are performing mid-air gestures especially when receiving auditory and tactile feedback. I also learnt that it is a relatively new field in hci so there is not much research that has been done on it previously.
-What would I have done differently?
+
+**What would I have done differently?**
 For this research, I would not have done anything different. I feel like they took an appropriate route regarding their research question.
 
-# Paper 5
+# Evaluating Haptic Feedback on a Steering Wheel in a Simulated Driving Scenario
 ### Reference
 Gözel Shakeri, Stephen A. Brewster, John Williamson, and Alexander Ng. 2016. Evaluating Haptic Feedback on a Steering Wheel in a Simulated Driving Scenario. In Proceedings of the 2016 CHI Conference Extended Abstracts on Human Factors in Computing Systems  - CHI EA ’16, ACM Press, San Jose, California, USA, 1744–1751. DOI:https://doi.org/10.1145/2851581.2892497
 
