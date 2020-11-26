@@ -66,7 +66,7 @@ Setup through google home app
 
 
 
-# Paper 1
+#  May the Force Be with You: Ultrasound Haptic Feedback for Mid-Air Gesture Interaction in Cars
 ### Reference
 Gözel Shakeri, John H. Williamson, and Stephen Brewster. 2018. May the Force Be with You: Ultrasound Haptic Feedback for Mid-Air Gesture Interaction in Cars. In Proceedings of the 10th International Conference on Automotive User Interfaces and Interactive Vehicular Applications, ACM, Toronto ON Canada, 1–10. DOI:https://doi.org/10.1145/3239060.3239081
 
@@ -78,118 +78,177 @@ I read this paper as it was written recently, so the technology would be up to d
 
 **Personal View of the Paper**
 The core contribution of this paper is involving ultrasound haptics in feedback for mid-air gestures. This is important 
-What problems does this paper address?
+ 
+**What problems does this paper address?**
 This paper addresses the problem of people taking their eyes off the road for too long a time when being given feedback on mid-air gesturing while driving. The aim is to design feedback for mid-air gesturing that doesn’t increase mental or visual demands on the driver or compromises driving performance.
-Is it an important problem?
+
+**Is it an important problem?**
 Yes, this is an important problem because there is a major safety concern regarding drivers being distracted while driving as it could cause an accident.
-What is the significance of the result and its solution?
+
+**What is the significance of the result and its solution?**
 The ideas are very significant as it could become a new way of providing feedback in cars without using visual aids. 
-What are the claimed novel contributions of the paper?
+
+**What are the claimed novel contributions of the paper?**
 The claimed novel contributions in this paper is the fact that they are using ultrasound haptic feedback alongside visual, audio, and peripheral vision. Ultrasound haptics provides tactile feedback to hands. 
-What previous work is the basis for this research?
+
+**What previous work is the basis for this research?**
 Previous work has been done on providing unimodal feedback for mid-air gesture interaction in cars. Bi-modal audio-visual feedback has also been explored for md-air gesture interaction. Multimodal feedback has been researched also and it has been shown that if designed well, it has the potential to reduce mental workload without compromising driving. Research has also been done on ultrasound feedback and how it works. A study had been done on pointing and tapping ultrasound buttons in mid-air. Another study had been done where participants had to distinguish between 6 3D ultrasound objects in which the authors claimed that any misidentification of the objects was due to a lack of visual feedback. Feedback on peripheral vision has been done previously and has been shown to not interfere with the performance of primary tasks. It has also been used in driving situations in combination with tactile feedback. Auditory feedback has been shown to reduce looking away time in driving situations and reduces eyes-off-the-road time with mid-air gestures without negatively affecting driving performance.
-What methodology has been used?
+
+**What methodology has been used?**
 A study was done to evaluate the effectiveness of multimodal feedback for three different mid-air gestures done in a simulated driving scenario. There were 17 participants between the ages of 19 and 40. There were 5 combinations of feedback modalities: feedback modalities: ultrasound (U), ultrasound-visual (UV), ultrasound-auditory (UA), ultrasound-peripheral (UP), and visual (V). These were the independent variables, and the dependent variables were lane deviation, visual attention to primary task, number of correct gestures, task duration, perceived workload, and a questionnaire. 
+
 The experiment was set up so that there was a Leap Motion sensor located at the gear stick at the top of an Ultrasound array. The participants would be wearing headphones sitting in a racing car chair facing the driving simulation which was projected in front of them. They would have a steering wheel in front of them which had a capacitive sensor and there would be a LED strip for peripheral visual feedback and a monitor for visual feedback. There was a webcam which recorded participants’ gaze. The driving scenario which was to be completed was called Lane Change Task.
+
 Each participant was to perform 25 mid-air gestures. This was done in 5 blocks where each block took roughly 6 minutes. 
+
 For the driving task, users drove in the middle lane for 20 seconds and then were asked to gesture. These gestures were asked by a pop-up message on the screen and through the headphones. At the same time, they were asked to change lane. They could prioritise either task but were encouraged to perform them quickly. Gestures were performed above the gear stick with participants’ right hand. These were done in 30 second intervals.
+
 They were then asked to fill out a workload questionnaire.
-Does the methodology seem appropriate for this problem?
+
+**Does the methodology seem appropriate for this problem?**
 The methodology seems appropriate for this problem as they were looking to see how well people performed gestures while driving. The apparatus that was set up was used to monitor their gaze & lane deviation which is what was being looked at. Furthermore, the experiment that was being done was not too taxing on the participant.
+
 They also received written feedback on how demanding the participants felt the tasks were. This good for them to know as, the less demanding the task is, the more focused the driver is on the road.
-What conclusions are drawn from the results?
+
+**What conclusions are drawn from the results?**
 Many conclusions are drawn from the results. These conclusions are given under the headings: Gaze, Gaze on Lane Deviation, Gaze on Secondary Task Performance, Lane Deviation, Secondary Task Performance, Subjective Workload and Preferences.
+
 Overall, the results suggest that using multimodal ultrasound feedback reduces eyes-off-the-road time significantly over visual feedback.
 Multimodal ultrasound feedback led to participants looking away from the road for less time than when they used Visual and Ultrasound Visual Feedback. 
 The type of feedback that the participant received had little effect on lane deviation. 
+
 There were big differences between secondary task performance and feedback condition. Best performed gestures were performed when receiving multimodal feedback and visual feedback (people are familiar with visual feedback already). Ultrasound-Audio had highest gesture performance.
+
 There was no significant difference in mental demand between unimodal and multimodal conditions even though unimodal ultrasound feedback caused the worst gesture performance. Participants did not notice any feedback patterns. They accepted any feedback regardless of whether it was correct or not. When presented multimodally, gesture performance remained stable whereas visual feedback and EORT decreased.
+
 V gesture had highest performance accuracy. This could be due to it being a discrete and static gesture. Swiping performed the worst, especially swiping right. Due to their continuity, the circle gesture was performed better than the swiping gesture as there is no reason for the participant to go back to the start as it is a continuous motion.
+
 There was overall a low success rate for gestures being performed correctly and this was assumed to be because there were no real consequences when the participant got the gesture wrong. 
+
 It was found that almost half of the participants preferred Ultrasound-Audio Feedback with Visual Feedback being the least preferred.
-Are they valid?
+
+**Are they valid?**
 These conclusions are valid as they are backed up by their results and there are statistics shown which prove that they are. There are also reasons given to why these conclusions are correct.
-What did I learn?
+
+**What did I learn?**
 I learnt that multimodal feedback is more effective than unimodal feedback regarding mid-air gesture interaction. I also learnt that ultrasound haptic feedback is something that could be used multimodally to aid this. 
-What would I have done differently?
+
+**What would I have done differently?**
 I would have tried to have had a more varied age range in participants as it was stated that all the participants were relatively young. An older selection of people may give different results, so it would be useful for them to be included. I would also have made it so there was a consequence when the participant performs a gesture, either a negative or a positive consequence. This would hopefully make the participants more motivated to do the correct gesture.
 
 
-# Paper 2
-Reference 
+# How Do Novice Older Users Evaluate and Perform Mid-Air Gesture Interaction for the First Time?
+### Reference 
 Arthur Theil Cabreira and Faustina Hwang. 2016. How Do Novice Older Users Evaluate and Perform Mid-Air Gesture Interaction for the First Time? In Proceedings of the 9th Nordic Conference on Human-Computer Interaction - NordiCHI ’16, ACM Press, Gothenburg, Sweden, 1–6. DOI:https://doi.org/10.1145/2971485.2996757
-Short summary
+
+**Short summary**
 This paper investigates how well novice older users perform mid-air gestures and what their opinions on them were. This paper introduces the concept of mid-air gesturing and the benefits of using it, including its intuitiveness. It also provides background into what has already been researched regarding older user performing touchscreen input and performing mid-air gestures to control a TV and gaming. To investigate whether older users struggle with mid-air gesturing or not, an experiment is undertaken by participants and this is described in this paper. It compares younger users and older users’ ability and opinions. The paper discusses the results they received from the experiment and discusses future work that could be done on this subject
-Why did I read this paper?
+
+**Why did I read this paper?**
 I read this paper because I thought that it addressed the important issue of older users using mid-air gestures. This is helpful in deciding which gestures are intuitive and easy to use for novice older users. This paper states that there was a gap in research for older users doing mid-air gestures.
-Personal View of the Paper
+
+**Personal View of the Paper**
 The core contribution of this paper is that it is exploring how older users interact with interfaces that use mid-air gesturing for input. This is important because, as input techniques are moving away from everything being buttons and touchscreens, people of all ages should be able to adapt and these interfaces must be accessible and intuitive for all users. This paper makes good use of bar charts to clearly show their results and it has images to demonstrate the experiment. I think this is a good paper because it contributes a new area of research that hadn’t really been explored in depth yet regarding mid-air gestures.
-What problems does this paper address?
+
+**What problems does this paper address?**
 This paper addresses the difference in how older novice users perform and evaluate mid-air gestures compared to younger novice users.
-Is it an important problem?
+
+**Is it an important problem?**
 Yes. At the time, there was not much research on how novice older users interacted with mid-air gesture interaction interfaces. This is important as these interfaces should be able to be used by people of all ages and all abilities. If this problem is overcome, then it could make mid-air gestures more universally available and appropriate for any user.
-What is the significance of the result and its solution?
+
+**What is the significance of the result and its solution?**
 The results are very significant as they could help shape how mid-air gestures are designed in the future, so they are intuitive for older users as well as younger users.
-What are the claimed novel contributions of the paper?
+
+**What are the claimed novel contributions of the paper?**
 How older users perform mid-air gestures and their attitudes towards them.
-What previous work is the basis for this research?
+
+**What previous work is the basis for this research?**
 There was not much work done previously on older users with this type of interface. However, research had been done on older adults using gesturing to control their TV. This experiment allowed for frequent breaks so there was no understanding on how fatigue could affect their actions. There was also research done on older users interacting with mobile touchscreens and full body motion games. These were all cited in the paper.
-What methodology has been used?
+
+**What methodology has been used?**
 40 adults who had never used mid-air gesture interaction before were gathered, 20 of which were ages 20-29 years old and 20 of which were 55-80 years old. There were two parts to this experiment. They used a leap motion sensor which was attached to a laptop.
+
 In the first part, the participants were asked to perform 15 gestures one after another. The gestures they were to do was shown in front of them. They were given time to familiarise themselves with the gesture recognition device. They were recorded while doing this and encouraged to communicate any thoughts they had while doing it.
+
 The second part of the experiment involved the participants performing 5 tasks using different gestures. This was also recorded to be analysed later. To do these tasks they were asked to read the instructions on the screen. They were able to ask for help if necessary. Once these tasks had been completed, they filled out a questionnaire about their experience
-Does the methodology seem appropriate for this problem?
+
+**Does the methodology seem appropriate for this problem?**
 This methodology does seem appropriate for this problem as they were trying to see if there was a difference between the way older users and younger users interacted with a mid-air gesture sensor and if either group found it more difficult. This experiment allowed for them to see how the users interacted with the sensor and see what problems they may have encountered while doing it. 
+
 They also receive written feedback using this methodology which is useful in finding out how the users found the gesturing.
-What conclusions are drawn from the results?
+
+**What conclusions are drawn from the results?**
 In the first part, older users and younger users perceived some of the gestures differently. They found different gestures the easiest whereas there were some similarities in the gestures they found most difficult.
+
 Mid-air gesturing is not clear as to where the gesture is to be performed as standard input techniques are. A struggle for older users was knowing where their hands should be while gesturing. 
+
 9/20 of the older users complained about needing to reposition their arms as they grew fatigued whereas over 15 of the younger participants claimed that mid-air gestures were easy to use.
+
 Some of the terms and icons used were misleading which led the user to failing attempts. Older users appeared to be affected greater than the younger users. 
+
 Overall, older users are just as competent as younger users, but they lack the confidence that younger users have when using this technology.
-Are they valid?
+
+**Are they valid?**
 These conclusions are valid and backed up by different bar charts.
-What did I learn?
-I learnt that, for mid-air gesture interaction, there is very little difference in how older and younger users perform them but there is a difference in their confidence. I also learnt that, by using novice users, evaluating and validating the appropriateness of mid-air gesture interaction for different age categories can be done efficiently. Furthermore, 
-What would I have done differently?
+
+**What did I learn?**
+I learnt that, for mid-air gesture interaction, there is very little difference in how older and younger users perform them but there is a difference in their confidence. I also learnt that, by using novice users, evaluating and validating the appropriateness of mid-air gesture interaction for different age categories can be done efficiently.
+
+**What would I have done differently?**
 The research appeared to be of a high standard and there isn’t much I would change. However, there is a gap between age groups from 30 to 54 inclusive. I would like to see this age range represented as they could have a different approach to mid-air gesturing that is equally as important as the two other age groups. If ethical permission was granted, it would be interesting to see how children perform these gestures as well.
 
-# Paper 3
-Reference
+# Towards optimization of mid-air gestures for in-vehicle interactions
+### Reference
 Jahani F. Hessam, Massimo Zancanaro, Manolya Kavakli, and Mark Billinghurst. 2017. Towards optimization of mid-air gestures for in-vehicle interactions. In Proceedings of the 29th Australian Conference on Computer-Human Interaction - OZCHI ’17, ACM Press, Brisbane, Queensland, Australia, 126–134. DOI:https://doi.org/10.1145/3152771.3152785
-Short summary
+
+**Short summary**
 This paper is based off of a previous study which developed the original set of gestures that could be done called “GestDrive”. This consisted of 12 gestures. Its aim was to optimise these gestures to find the most appropriate gestures that could be done while driving. It looks in to three methods to find appropriate gestures: gesture elicitation study, evaluation survey & analysis of survey data. It also describes previous work that has been done to make cars safer and how mid-air gestures have been used already. It found that most of the results they discovered supported the previous study that had been done.
-Why did I read this paper?
+
+**Why did I read this paper?**
 I chose to read this paper because, initially, from the title, I thought that it was important to optimise the hand gestures used in cars as it is important to have the best possible selection of gestures. Similar to other papers under this research, it was only written three years ago but this is due to mid-air gesture interaction in cars being a relatively new topic.
-Personal View of the Paper
+
+**Personal View of the Paper**
 This paper makes a very important contribution to the HCI side of driving as it explores the idea of finding the safest gestures possible for drivers to perform while staying as focussed on driving as possible.
 I think this is a good paper because the ideas that are presented in the paper had not been explored yet.
-What problems does this paper address?
+
+**What problems does this paper address?**
 This paper addresses the problem of cars evolving to be more technologically advanced but not necessarily safer. This paper aims to reduced cognitive overload in drivers by creating a set of gestures that are optimised for drivers.
-Is it an important problem?
+
+**Is it an important problem?**
 This is a very important problem, because if drivers are distracted while driving, then they are potentially dangerous, so by reducing as many distractions as possible, drivers can be considered as safer on the road.
-What is the significance of the result and its solution?
+
+**What is the significance of the result and its solution?**
 The results presented in this paper are very significant as the gestures which are “optimised” through the analysis will be able to be used in lots of research into mid-air gesture interaction in cars. It has opened a door as to what gestures are the most appropriate.
-What are the claimed novel contributions of the paper?
+
+**What are the claimed novel contributions of the paper?**
 The claimed novel contributions of this paper is it provides a detailed analysis on mid-air gestures to help understand the acceptance rates, any gestures that are seen as being confusing and if unintentional input could affect safety.
 Another important contribution is a finalised set of optimised gestures that are able to be recognised.
-What previous work is the basis for this research?
+
+**What previous work is the basis for this research?**
 There has been previous work done on intelligent vehicles, driving safety, in-vehicle gesture interfaces and optimization for gestural interfaces. Intelligent vehicles are becoming more popular, but safety needs to be regarding them as the driver cannot be too distracted by all the features while driving. Touch screen interfaces are the most common type of interfaces in current vehicles, but it does cause distraction for the driver. Speech input has also been considered but it has been found to increase cognitive load and therefore distract the driver. Mid-air gesture interfaces have only recently been possible to use in cars. They have shown potential in reducing distraction for drivers.
-What methodology has been used?
+
+**What methodology has been used?**
 Firstly, a gesture elicitation survey is done in a simulated driving scenario. There were six tasks to be done to control the air conditioning. Participants were asked to gesture any way they’d like while driving.
+
 Then an evaluation study was done to assess how appropriate GestDrive is. There were 3 online surveys for participants to fill out. They were asked to rate the usability of gestures for a task while driving. There was 18 tasks across three groupings: Air Condition, Car & Media Control.
+
 Finally, to further assess GestDrive’s appropriateness, an acceptance index was created from the surveys to be between (-1,1) and if it was between (0.5,1) then it was deemed appropriate, if it was in the middle then it was deemed a confusing gesture and if it was low, then it was deemed inappropriate.
-Does the methodology seem appropriate for this problem?
+
+**Does the methodology seem appropriate for this problem?**
 Yes, the methodology does seem appropriate for this problem as it breaks the problem up into three parts which are easy to follow and understand for participants. It yields results that are appropriate and answer the question they were asking.
-What conclusions are drawn from the results?
+
+**What conclusions are drawn from the results?**
 The results showed that the gestures that were deemed as appropriate support previous research on GestDrive with only 4 exceptions.
 Most of the gestures which involved controlling an aspect of the car were deemed unacceptable. The only two that weren’t were turning the engine on & off and wiping the windshield. Turning on/off the engine could be potentially dangerous if someone accidentally does this gesture while driving.
 Media control was the most appropriate group of tasks, followed by air condition and finally car control. 
-Are they valid?
+
+**Are they valid?**
 Yes, these conclusions were valid as they were backed up in the results section which had tables and statistics.
-What did I learn?
+
+**What did I learn?**
 I learnt that not all gestures are appropriate to be done while driving and that not all tasks that can be done using mid-air gestures should be done as it could be too dangerous.
-What would I have done differently?
+
+**What would I have done differently?**
 I would maybe have described the previous paper in more detail or not referenced it as much as it takes away from a lot of what is being done in this study.
 
 # Novel Multimodal Feedback Techniques for In-Car Mid-Air Gesture Interaction
