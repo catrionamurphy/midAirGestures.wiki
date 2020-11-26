@@ -31,7 +31,7 @@
 
 **Issues**
 * [Leap Motion Set Up](https://github.com/catrionamurphy/midAirGestures/wiki/Leap-Motion-Issues)
-* [Survey](https://github.com/catrionamurphy/midAirGestures/wiki/Survey-Issues)
+* [Gesture Elicitation](https://github.com/catrionamurphy/midAirGestures/wiki/Survey-Issues)
 
 **Analysis**
 * [Graphs](https://github.com/catrionamurphy/midAirGestures/wiki/Analysis-of-Gesture-Graphs)
