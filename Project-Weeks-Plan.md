@@ -22,9 +22,18 @@
 * Compare Leap & Kinect & decide which one I should use
 
 **Saturday**
-
+* Compare SDK gestures to my own
 
 **Sunday**
+* Design UI
 
+**Monday**
+* Start implementing UI
 
+**Tuesday**
 
+**Wednesday**
+
+**Thursday**
+
+**Friday**
