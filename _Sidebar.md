@@ -35,6 +35,7 @@
 * [Consent Forms](https://github.com/catrionamurphy/midAirGestures/wiki/Consent-Form)
 * [Information Sheet](https://github.com/catrionamurphy/midAirGestures/wiki/Information-Sheet)
 * [Follow Up Survey](https://github.com/catrionamurphy/midAirGestures/wiki/Follow-Up-Gesture-Elicitation-Survey)
+* [Gestures](https://github.com/catrionamurphy/midAirGestures/wiki/Gestures-To-Implement)
 
 **Issues**
 * [Leap Motion Set Up](https://github.com/catrionamurphy/midAirGestures/wiki/Leap-Motion-Issues)
