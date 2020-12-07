@@ -35,5 +35,8 @@
 **Wednesday**
 
 **Thursday**
+* Start status report
+* Plan evaluations
 
 **Friday**
+* Status Report
