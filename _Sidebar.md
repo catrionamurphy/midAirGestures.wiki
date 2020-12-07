@@ -12,6 +12,8 @@
 * [Meeting 6](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-6-Minutes)
 * [Meeting 7](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-7-Minutes)
 * [Meeting 8](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-8-Minutes)
+* [Meeting 9](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-9-Minutes)
+* [Meeting 10](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-10-Minutes)
 
 **Research**
 * [Cars](https://github.com/catrionamurphy/midAirGestures/wiki/Research-on-Cars)
