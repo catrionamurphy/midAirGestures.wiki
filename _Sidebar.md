@@ -4,6 +4,7 @@
 
 
 **Minutes**
+* Semester 1
 * [Meeting 1](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-1-Minutes)
 * [Meeting 2](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-2-Minutes)
 * [Meeting 3](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-3-Minutes)
