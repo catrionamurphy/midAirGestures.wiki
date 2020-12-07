@@ -39,4 +39,4 @@
 * Plan evaluations
 
 **Friday**
-* Status Report
+* Status Report Finished & Submitted
