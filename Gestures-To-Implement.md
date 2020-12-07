@@ -35,4 +35,5 @@ I will try to implement swiping up & down to adjust the brightness level of the 
 I will try to implement the drinking gesture to open the champagne cooler. This will be tricky & I am unsure about how I will implement this.
 
 **Conclusion**
-I have chosen 9 different gestures to implement currently. There are other gestures I could have chosen but these include a selection of novel actions along with a few more basic actions. If the implementation goes smoothly, I will implement a couple more and if it doesn't go to plan, I may have to leave some out. However, I feel like this is a reasonable amount of gestures to include.
+
+I have chosen 9 different gestures to implement currently. There are other gestures I could have chosen but these include a selection of novel actions along with a few more basic actions. If the implementation goes smoothly, I will implement a couple more and if it doesn't go to plan, I may have to leave some out or adjust them to something easier. However, I feel like this is a reasonable amount of gestures to include.
