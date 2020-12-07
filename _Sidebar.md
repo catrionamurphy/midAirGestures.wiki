@@ -45,3 +45,4 @@
 **Analysis**
 * [Graphs](https://github.com/catrionamurphy/midAirGestures/wiki/Analysis-of-Gesture-Graphs)
 * [Follow-Up Graphs](https://github.com/catrionamurphy/midAirGestures/wiki/Follow-Up-Graphs)
+* [Literature Review](https://github.com/catrionamurphy/midAirGestures/wiki/Literature-Review)
