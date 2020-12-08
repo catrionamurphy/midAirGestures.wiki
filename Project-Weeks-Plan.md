@@ -6,6 +6,7 @@
 **Tuesday**
 * Lectures 9-11 1-3
 * Supervisor Meeting
+* Research Kinect
 * Leap Motion Coding
 
 **Wednesday**
