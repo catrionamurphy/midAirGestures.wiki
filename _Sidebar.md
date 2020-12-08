@@ -2,6 +2,7 @@
 * [Home](https://github.com/catrionamurphy/midAirGestures/wiki)
 * [Project Proposal](https://github.com/catrionamurphy/midAirGestures/wiki/Mid-Air-Gesture-Interaction-in-Cars)
 * [December Plan](https://github.com/catrionamurphy/midAirGestures/wiki/Project-Weeks-Plan)
+* [Status Report](https://github.com/catrionamurphy/midAirGestures/wiki/Status-Report)
 
 
 **Minutes**
