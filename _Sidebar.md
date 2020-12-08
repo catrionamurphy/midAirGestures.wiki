@@ -5,7 +5,8 @@
 
 
 **Minutes**
-* Semester 1
+
+Semester 1
 * [Meeting 1](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-1-Minutes)
 * [Meeting 2](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-2-Minutes)
 * [Meeting 3](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-3-Minutes)
@@ -16,7 +17,8 @@
 * [Meeting 8](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-8-Minutes)
 * [Meeting 9](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-9-Minutes)
 * [Meeting 10](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-10-Minutes)
-* Semester 2
+
+Semester 2
 
 **Research**
 * [Cars](https://github.com/catrionamurphy/midAirGestures/wiki/Research-on-Cars)
