@@ -4,7 +4,11 @@ I will try to implement the dial gesture for adjusting the volume of the audio i
 
 **Wiggle Fingers**
 
-I will try to implement the wiggling fingers gesture for tuning on the massage chair as it was the preferred gesture for 75% of the participants.
+I will try to implement the wiggling fingers gesture for turning on the massage chair as it was the preferred gesture for 75% of the participants.
+
+****EDIT - Circle**
+
+I will implement a circle gesture for turning the massage chair on and off. This is because I can do two gestures that are similar but not exactly the same to switch between on and off. To turn the massage chair on - clockwise circle. To turn the massage chair off anti-clockwise circle.
 
 **Wave**
 
