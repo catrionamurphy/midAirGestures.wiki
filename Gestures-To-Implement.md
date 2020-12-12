@@ -2,6 +2,8 @@
 
 I will try to implement the dial gesture for adjusting the volume of the audio in the car. This is due to the fact that the majority of participants found it to be very intuitive.
 
+I will also use it to change the temperature in the car. However, to do so, I will have a gesture that must be performed beforehand to signal if they want to adjust volume or temperature. This will be shown on display.
+
 **Wiggle Fingers**
 
 I will try to implement the wiggling fingers gesture for turning on the massage chair as it was the preferred gesture for 75% of the participants.
@@ -41,3 +43,7 @@ I will try to implement the drinking gesture to open the champagne cooler. This 
 **Conclusion**
 
 I have chosen 9 different gestures to implement currently. There are other gestures I could have chosen but these include a selection of novel actions along with a few more basic actions. If the implementation goes smoothly, I will implement a couple more and if it doesn't go to plan, I may have to leave some out or adjust them to something easier. However, I feel like this is a reasonable amount of gestures to include.
+
+**Plan for Implementation**
+
+Firstly, I will try and have the leap motion detect most of the gestures, if possible. Once this is done, I will separate them all into different files so that they can be used with a GUI. However, since some of the gestures involve the same "elements", I will ensure that you cannot change the ambient lighting, air conditioning or volume while the massage chair is on so that there is no confusion. This may not be effective in real life but due to time constraints, it would be hard to try and do it all at once and there may be a lot of confusion when it comes to testing. If the user wants to come out of the massage chair mode they will have to switch it off.
