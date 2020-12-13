@@ -38,7 +38,7 @@ I will try to implement swiping left & right to change the colours of the ambien
 
 I will try to implement swiping up & down to adjust the brightness level of the ambient lighting. There were three options but two were already voted to be appropriate for other actions and swiping was the most popular for this action despite two people saying it was not intuitive.
 
-**Drink**
+~~**Drink**~~
 
 I will try to implement the drinking gesture to open the champagne cooler. This will be tricky & I am unsure about how I will implement this.
 
