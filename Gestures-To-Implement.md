@@ -14,7 +14,7 @@ I will implement a circle gesture for turning the massage chair on and off. This
 
 This was an option that some people liked for turning the massage chair on/off but it wasn't the favourite. However, I believe it makes most sense for this scenario.
 
-**Wave**
+~~**Wave**~~
 
 I will try to implement the wave gesture for the wave format of the massage chair. This gesture may be too tricky to programme on the leap motion so I may need to adapt it
 
