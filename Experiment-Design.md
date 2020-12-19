@@ -4,7 +4,7 @@ Participants will be asked to perform tasks for five different scenarios. These 
 
 The Scenarios:
 * **Temperature**: Turn temperature to max and min
-* **Volume**
+* **Volume**: Change volume to ___
 * **Open Champagne Cooler**
 * **Ambient Lighting**: Change the colour to ____ and set the brightness to ____
 * **Massage Chair** 
