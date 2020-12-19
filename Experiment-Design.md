@@ -1,3 +1,10 @@
 The aim of this experiment is to determine how well users perform a series of tasks with mid-air gestures. Unfortunately, we can not do this in a car setting due to covid safety measures so it will be done in a controlled environment.
 
 Participants will be asked to perform tasks for five different scenarios. These scenarios include: changing the temperature, changing the volume, opening the champagne cooler, adjusting the ambient lighting in the car and changing the settings of the massage chair. 
+
+The Scenarios:
+* **Temperature**: Turn temperature to max and min
+* **Volume**
+* **Open Champagne Cooler**
+* **Ambient Lighting**
+* **Massage Chair**
