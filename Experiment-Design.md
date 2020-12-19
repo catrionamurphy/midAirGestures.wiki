@@ -14,3 +14,9 @@ The Scenarios:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;>Set to ___ format
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;>Change intensity level to ___
+
+**OR**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;>Turn on massage chair
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;>Turn off massage chair
