@@ -20,3 +20,5 @@ The Scenarios:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;>Turn on massage chair
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;>Turn off massage chair
+
+After each scenario, the participants will be asked to complete a NASA TLX Workload Survey.
