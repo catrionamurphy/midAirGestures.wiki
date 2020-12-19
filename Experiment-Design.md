@@ -6,5 +6,11 @@ The Scenarios:
 * **Temperature**: Turn temperature to max and min
 * **Volume**
 * **Open Champagne Cooler**
-* **Ambient Lighting**
-* **Massage Chair**
+* **Ambient Lighting**: Change the colour to ____ and set the brightness to ____
+* **Massage Chair** 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;>Turn on massage chair
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;>Set to ___ format
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;>Change intensity level to ___
