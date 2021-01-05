@@ -3,6 +3,9 @@ The aim of this experiment is to determine how well users perform a series of ta
 Participants will be asked to perform tasks for five different scenarios. These scenarios include: changing the temperature, changing the volume, opening the champagne cooler, adjusting the ambient lighting in the car and changing the settings of the massage chair. 
 
 The Scenarios:
+
+Each participant will be asked to sit in front of my laptop with the motion sensor directly in the middle of the screen sat on the keyboard. Due to the nature of my experiment, I will have to set up each individual part. However, to ensure I am within Covid guidelines
+
 * **Temperature**: Turn temperature to max and min
 * **Volume**: Change volume to ___
 * **Open Champagne Cooler**
