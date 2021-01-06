@@ -28,3 +28,6 @@ After each scenario, the participants will be asked to complete a NASA TLX Workl
 
 ### Questionnaire
 
+### Participants
+* My Family - 3 People, 2 Male, 1 Female
+* Extended Household - 5 people, 4 Male, 1 Female
