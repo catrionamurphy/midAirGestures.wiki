@@ -10,17 +10,17 @@
 > options ultraviolet, electricBlue, sparkBlue, moonlight, daylight, iceWhite, amberGlow, limelight, sunset, racingRed
 8. Can you set the volume to ___?
 9. Can you set the temperature to ___?
+10. Can you open the champagne cooler?
 
 I will have 8 participants and I will use a random number generator to create the order of the scenarios for each person.
 
 Random Lists: https://www.randomlists.com/random-numbers
 
-1. 9 6 1 2 5 8 7 4 3
-2. 2 6 8 9 4 3 5 7 1
-3. 1 4 2 6 8 5 7 3 9
-4. 5 6 4 7 1 3 8 2 9
-5. 3 5 6 7 1 9 2 8 4
-6. 4 7 8 2 9 6 1 5 3
-7. 5 4 8 9 1 3 7 6 2
-8. 4 6 9 7 2 5 8 3 1
-
+1. 2 3 6 1 5 7 8 4 10 9
+2. 1 3 4 9 2 8 5 6 7 10
+3. 8 10 3 6 9 7 4 2 1 5
+4. 4 6 1 9 8 2 7 5 3 10
+5. 9 2 4 10 7 8 1 5 6 3
+6. 1 10 7 6 3 9 8 5 2 4
+7. 4 7 10 5 3 6 9 2 8 1
+8. 2 6 4 1 3 7 10 9 5 8
