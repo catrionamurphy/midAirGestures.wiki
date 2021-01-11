@@ -3,12 +3,12 @@
 * Massage Chair
 * Champagne Cooler
 * Wave -https://ericeastwood.com/blog/7/animated-sine-wave-two-ways-with-pygame-and-tkinter
+* Hot Stone
 
 ### What needs tweaking?
 * Ambient Lighting
 * Volume
 * Temperature
-* Hot Stone
 * Pulse
 
 ### Everything
