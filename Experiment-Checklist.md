@@ -17,7 +17,6 @@
 * Wave
 * Pulse/Pulse Duo
 * Hot Stone
-* Combination
 * Ambient Lighting
 * Volume
 * Temperature
