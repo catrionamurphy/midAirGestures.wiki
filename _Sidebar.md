@@ -53,7 +53,7 @@ Semester 2
 * [Literature Review](https://github.com/catrionamurphy/midAirGestures/wiki/Literature-Review)
 
 **Experiment**
-* [Introduction Script]
+* [Introduction Script](https://github.com/catrionamurphy/midAirGestures/wiki/Introduction-Script---Final-Evaluation)
 * [Debriefing Script]
 * [Information Sheet]
 * [Consent Form]
