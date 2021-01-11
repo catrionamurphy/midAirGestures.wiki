@@ -54,6 +54,6 @@ Semester 2
 
 **Experiment**
 * [Introduction Script](https://github.com/catrionamurphy/midAirGestures/wiki/Introduction-Script---Final-Evaluation)
-* [Debriefing Script]
-* [Information Sheet]
-* [Consent Form]
+* [Debriefing Script](https://github.com/catrionamurphy/midAirGestures/wiki/Debrief-Script-Experiment)
+* [Information Sheet](https://github.com/catrionamurphy/midAirGestures/wiki/Information-Sheet-Experiment)
+* [Consent Form](https://github.com/catrionamurphy/midAirGestures/wiki/Consent-Form-Experiment)
