@@ -4,7 +4,7 @@
 * Champagne Cooler
 
 ### What hasn't been started yet?
-* Wave
+* Wave -https://ericeastwood.com/blog/7/animated-sine-wave-two-ways-with-pygame-and-tkinter
 * Pulse
 * Combination
 
