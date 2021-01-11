@@ -2,18 +2,14 @@
 * Intensity Level
 * Massage Chair
 * Champagne Cooler
-
-### What hasn't been started yet?
 * Wave -https://ericeastwood.com/blog/7/animated-sine-wave-two-ways-with-pygame-and-tkinter
-* Pulse
-* Combination
 
 ### What needs tweaking?
 * Ambient Lighting
 * Volume
 * Temperature
 * Hot Stone
-
+* Pulse
 
 ### Everything
 * Massage Chair on/off
