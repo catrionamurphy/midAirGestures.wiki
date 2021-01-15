@@ -1,0 +1,2 @@
+## Car differences.
+My project is based on a Range Rover. However, I only have a Volkswagen Polo. While doing my experiment, participants will have much less space to perform the gestures than if they were able to do it in a range rover.
