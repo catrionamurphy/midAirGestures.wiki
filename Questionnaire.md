@@ -14,4 +14,11 @@
 * Are there any other gestures you would prefer to have done?
 * Is there anything you would like to be able to do in the back seat using mid air gestures?
 
+## Position
+* Did you prefer doing the gestures facing forward or to your side?
+* Which hand did you use when gesturing to your side?
+* Was this uncomfortable?
+* Would you have preferred to be on the opposite side?
+
+
 **Google Form:** https://forms.gle/o5ST8SX5Mbt5enCG6
