@@ -14,6 +14,7 @@
 10. Can you open the champagne cooler?
 
 I will have 8 participants and I will use a random number generator to create the order of the scenarios for each person.
+Each scenario will be done 3 times per participant, both forward-facing and to their side (ie. centre console).
 
 Random Lists: https://www.randomlists.com/random-numbers
 
