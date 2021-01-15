@@ -6,8 +6,9 @@
 4. Can you turn on pulse?
 5. Can you turn on pulse duo?
 6. Can you set the intensity level to ___?
-7. Can you set the colour of the ambient lighting to ____ and the brightness to (1-4)?
+7. Can you set the colour of the ambient lighting to ____?
 > options ultraviolet, electricBlue, sparkBlue, moonlight, daylight, iceWhite, amberGlow, limelight, sunset, racingRed
+8. Can you set the brightness to (1-4)?
 8. Can you set the volume to ___?
 9. Can you set the temperature to ___?
 10. Can you open the champagne cooler?
