@@ -22,6 +22,7 @@ Semester 1
 Semester 2
 * [Meeting 11](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-11-Minutes)
 * [Meeting 12](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-12-Minutes)
+* [Meeting 13](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-13-Minutes)
 
 **Research**
 * [Cars](https://github.com/catrionamurphy/midAirGestures/wiki/Research-on-Cars)
