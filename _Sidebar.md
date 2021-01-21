@@ -48,6 +48,8 @@ Semester 2
 * [Leap Motion Set Up](https://github.com/catrionamurphy/midAirGestures/wiki/Leap-Motion-Issues)
 * [Gesture Elicitation](https://github.com/catrionamurphy/midAirGestures/wiki/Survey-Issues)
 * [Follow-Up](https://github.com/catrionamurphy/midAirGestures/wiki/Follow-Up-Survey-Issues)
+* [Questionnaire](https://github.com/catrionamurphy/midAirGestures/wiki/Questionnaire-Issues)
+* [Experiment]()
 
 **Analysis**
 * [Graphs](https://github.com/catrionamurphy/midAirGestures/wiki/Analysis-of-Gesture-Graphs)
