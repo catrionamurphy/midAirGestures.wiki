@@ -15,3 +15,17 @@ New, more refined questions that are focused.
 13. Is it clear how ___ works?
 14. Would you use it?
 15. Does it feel gimmicky?
+
+Neilsen's Usability Heuristics Survey Questions
+
+1. 
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+
