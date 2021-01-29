@@ -18,14 +18,14 @@ New, more refined questions that are focused.
 
 Neilsen's Usability Heuristics Survey Questions
 
-1. 
-2.
-3.
-4.
-5.
-6.
-7.
-8.
+1. I knew when I was doing something right or wrong.
+2. The symbols and animations used were easy to understand.
+3. Would you have liked an option to be able to start over?
+4. Each page was consistent and easy to understand.
+5. Would you have benefitted from an error message pop up if you were doing a gesture wrong for a given task?
+6. I was able to remember what gesture was to be performed by the task name. i.e. what you were to do for the wave function.
+7. 
+8. The information provided on the screen was not too cluttered and provided just enough information.
 9.
-10.
+10. Would you have preferred a video demonstrating how to do the gesture rather than me demonstrating them at the start?
 
