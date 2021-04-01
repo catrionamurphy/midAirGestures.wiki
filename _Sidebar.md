@@ -31,6 +31,7 @@ Semester 2
 * [Meeting 19](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-19-Minutes)
 * [Meeting 20](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-20-Minutes)
 * [Meeting 21](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-21-Minutes)
+* [Meeting 22](https://github.com/catrionamurphy/midAirGestures/wiki/Meeting-22-Minutes)
 
 **Research**
 * [Cars](https://github.com/catrionamurphy/midAirGestures/wiki/Research-on-Cars)
@@ -38,7 +39,6 @@ Semester 2
 * [Summaries](https://github.com/catrionamurphy/midAirGestures/wiki/Summaries)
 * [Range Rover](https://github.com/catrionamurphy/midAirGestures/wiki/Range-Rover)
 * [Leap Motion](https://github.com/catrionamurphy/midAirGestures/wiki/Leap-Motion)
-* [Kinect]
 
 **Design**
 * [User Personas, Stories & Scenarios](https://github.com/catrionamurphy/midAirGestures/wiki/User-Personas,-Stories-&-Scenarios)
