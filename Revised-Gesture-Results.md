@@ -19,8 +19,8 @@
 ||5|no|
 ||6|was a lot easier for me to use with my hands|
 |4|1|Yes|
-||2||
-||3||
-||4||
-||5||
-||6||
+||2|found it tricky|
+||3|this one|
+||4|i liked that it didn't track my hand when I was trying not to strain my wrist while trying to make it bigger, In the last one I would try and make it go bigger but it would strain my wrist and then pick it up as me going down|
+||5|No|
+||6|No|
