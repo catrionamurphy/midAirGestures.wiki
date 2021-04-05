@@ -75,5 +75,5 @@ Semester 2
 * [Usability Heuristics](https://github.com/catrionamurphy/midAirGestures/wiki/10-Usability-Heuristics-for-User-Interface-Design)
 
 **Revised Gesture**
-* [Experiment]
+* [Experiment](https://github.com/catrionamurphy/midAirGestures/wiki/Revised-Gesture-Experiment)
 * [Evaluation Questions]
