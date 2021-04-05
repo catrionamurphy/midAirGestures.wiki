@@ -73,3 +73,7 @@ Semester 2
 * [Scenarios](https://github.com/catrionamurphy/midAirGestures/wiki/Scenarios)
 * [Follow-Up Survey](https://github.com/catrionamurphy/midAirGestures/wiki/Follow-Up-Survey)
 * [Usability Heuristics](https://github.com/catrionamurphy/midAirGestures/wiki/10-Usability-Heuristics-for-User-Interface-Design)
+
+**Revised Gesture**
+* [Experiment]
+* [Evaluation Questions]
