@@ -76,5 +76,6 @@ Semester 2
 
 **Revised Gesture**
 * [Experiment](https://github.com/catrionamurphy/midAirGestures/wiki/Revised-Gesture-Experiment)
+* [Introduction Script](https://github.com/catrionamurphy/midAirGestures/wiki/Revised-Gesture-Introduction-Script)
 * [Evaluation Questions](https://github.com/catrionamurphy/midAirGestures/wiki/Revised-Gesture-Evaluation-Questions)
 * [Results](https://github.com/catrionamurphy/midAirGestures/wiki/Revised-Gesture-Results)
