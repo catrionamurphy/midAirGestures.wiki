@@ -1,0 +1,3 @@
+This experiment aims to introduce a new gesture which is an improvement on the previous dial gesture. This will be demonstrated and then you will be asked to perform this gesture in front of the sensor while sitting in the backseat of a car. 
+You will then be asked a series of questions and will be recorded.
+If, at any time, you wish to drop out and have your data deleted, just let the evaluator know. 
