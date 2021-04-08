@@ -1,3 +1,5 @@
+(From RMT course)
+
 Shakeri et al. [4] presented a study on new ways to present feedback in cars while the driver is
 performing mid-air gestures. This paper focused on moving away from visual feedback and
 towards alternate channels that are less important to driving and therefore would result in less
